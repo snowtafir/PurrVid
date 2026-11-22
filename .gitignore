@@ -63,6 +63,7 @@ $RECYCLE.BIN/
 *.iml
 *.sublime-project
 *.sublime-workspace
+.deep-copilot/
 
 # ---- 构建产物 ----------------------------------------------------------------
 # dist/ 由 `node build.mjs` 生成（PurrVid-firefox-v* / PurrVid-chrome-v*），

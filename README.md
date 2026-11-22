@@ -24,7 +24,7 @@ English · [简体中文](README.zh-CN.md) · [Changelog](CHANGELOG.md)
 
 ## Overview
 
-PurrVid is a starry-sky catgirl who lives in the corner of your video pages. She adds a small floating button to the bottom-right corner; click it to open an in-page panel that parses the current video and lets you pick a quality and download — no extra tab, no copy-pasting URLs. She sniffs standard **HLS / DASH / direct** media on any site, with dedicated handling for **Bilibili** and **YouTube**.
+PurrVid is a starry-sky catgirl who lives in the corner of your video pages. She adds a small floating button to the bottom-right corner; click it to open an in-page panel that parses the current video and lets you pick a quality and download — no extra tab, no copy-pasting URLs. She sniffs standard **HLS / DASH / direct** media on any site, with dedicated handling for **Bilibili**.
 
 The whole project is plain ES modules (no bundler, no framework). One shared codebase at the repository root ships to both Firefox and Chrome.
 
@@ -33,7 +33,6 @@ The whole project is plain ES modules (no bundler, no framework). One shared cod
 - **In-page panel** — a persistent floating button with a smooth expand / collapse animation; nothing leaves the page. The button and the panel can be dragged anywhere within the viewport, and the dragged position is remembered.
 - **Generic sites** — automatic media sniffing surfaces HLS / DASH / direct links in the same panel.
 - **Bilibili** — videos and bangumi (anime), multi-part pages, quality follows the player. Two download modes: merge (audio + video can also be saved individually), or hand off to the browser.
-- **YouTube** — HLS streams with quality / audio-track selection.
 - **Background downloads** — cross-origin HLS / direct resources are fetched by the extension background, bypassing page CORS / CSP; every download path shows byte-level progress and can be canceled in place.
 - **Muxing in the browser** — audio + video are merged locally with `ffmpeg.wasm`; no server involved.
 - **Cross-browser** — Firefox (event page) and Chrome (service worker + offscreen document) from a single source.
@@ -81,9 +80,9 @@ Go to the [Releases page](https://github.com/snowtafir/PurrVid/releases), downlo
 
 > Quality always follows the Bilibili player. Switching quality or episodes refreshes the panel automatically. While a merge / separate download is running, do not refresh or close the page.
 
-### YouTube & generic sites
+### Generic sites
 
-The same panel lists the sniffed HLS / DASH / direct resources. YouTube uses HLS; pick the quality and (when available) the audio track, with an estimated size per quality. Cross-origin resources are downloaded through the extension background, bypassing the page's CORS / CSP restrictions; progress is shown in the panel and any download can be canceled in place.
+The same panel lists the sniffed HLS / DASH / direct resources. For HLS you can pick the quality and (when available) the audio track, with an estimated size per quality. Cross-origin resources are downloaded through the extension background, bypassing the page's CORS / CSP restrictions; progress is shown in the panel and any download can be canceled in place.
 
 ### Popup
 
@@ -98,7 +97,7 @@ The toolbar popup is intentionally minimal: an **auto-sniff** toggle, an **alway
 PurrVid/
 ├─ manifest.json                 # Firefox manifest (source of truth)
 ├─ bilibili-engine.js            # Bilibili parser / downloader (page MAIN world)
-├─ universal-panel.js            # In-page panel for YouTube / generic sites
+├─ universal-panel.js            # In-page panel for generic sites
 ├─ popup.html / popup.js         # Minimal toolbar popup
 ├─ background/                   # Service worker (Chrome) / event page (Firefox)
 ├─ content/                      # Loader, media sniffer, relay, page bridges
