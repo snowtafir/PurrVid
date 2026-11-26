@@ -39,7 +39,7 @@
 
 ## 安装
 
-> 需要 **Firefox 140+** 或 **Chrome 116+**。
+> 需要 **Firefox 140+** 或 **Chrome / Edge 116+**。
 
 ### Firefox
 
@@ -51,12 +51,17 @@
 
 前往 [Release 页面](https://github.com/snowtafir/PurrVid/releases)，下载 Firefox 版本（`.xpi`），在 Firefox 中打开即可安装。
 
-### Chrome/Edge
+### Edge
 
-前往 [Release 页面](https://github.com/snowtafir/PurrVid/releases)，下载 Chrome 版本（`.zip`）并解压，然后：
+访问 [PurrVid · 星喵助手 – Microsoft Edge 加载项](https://microsoftedge.microsoft.com/addons/detail/nfchpidpnchnbpkbomclmmdeipinbffg)，点击 **获取** 即可安装。
 
-1. 打开 `chrome://extensions`/ `edge://extensions`，右上角、左下角开启 **开发者模式**。
-2. 点击 **加载已解压的扩展程序**，选择解压出的 `PurrVid-chrome-v{version}/` 目录。
+> Edge 加载项商店只支持在 Edge 浏览器内安装，其它浏览器打开会提示「与你的浏览器不兼容」。
+
+### Chrome / 其它 Chromium 浏览器
+
+1. 前往 [Release 页面](https://github.com/snowtafir/PurrVid/releases)，下载 Chrome 版本（`.zip`）并解压。
+2. 打开 `chrome://extensions`，右上角开启 **开发者模式**。
+3. 点击 **加载已解压的扩展程序**，选择解压出的 `PurrVid-chrome-v{version}/` 目录。
 
 ### 从源码加载（开发者）
 

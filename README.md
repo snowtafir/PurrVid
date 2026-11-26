@@ -39,7 +39,7 @@ The whole project is plain ES modules (no bundler, no framework). One shared cod
 
 ## Installation
 
-> Requires **Firefox 140+** or **Chrome 116+**.
+> Requires **Firefox 140+** or **Chrome / Edge 116+**.
 
 ### Firefox
 
@@ -51,12 +51,17 @@ Visit [PurrVid – Firefox Add-on](https://addons.mozilla.org/zh-CN/firefox/addo
 
 Go to the [Releases page](https://github.com/snowtafir/PurrVid/releases), download the Firefox build (`.xpi`), and open it in Firefox to install.
 
-### Chrome/Edge
+### Edge
 
-Go to the [Releases page](https://github.com/snowtafir/PurrVid/releases), download the Chrome build (`.zip`), and unzip it. Then:
+Visit [PurrVid – Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/nfchpidpnchnbpkbomclmmdeipinbffg) and click **Get**.
 
-1. Open `chrome://extensions`/`edge://extensions` and enable **Developer mode** (top-right/left-bottom).
-2. Click **Load unpacked** and select the extracted `PurrVid-chrome-v{version}/` folder.
+> The Edge Add-ons store only installs from within Edge; other browsers will see an "incompatible with your browser" notice.
+
+### Chrome / other Chromium browsers
+
+1. Go to the [Releases page](https://github.com/snowtafir/PurrVid/releases), download the Chrome build (`.zip`), and unzip it.
+2. Open `chrome://extensions` and enable **Developer mode** (top-right).
+3. Click **Load unpacked** and select the extracted `PurrVid-chrome-v{version}/` folder.
 
 ### Load from source (developers)
 
